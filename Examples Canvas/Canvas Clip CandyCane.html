@@ -57,7 +57,9 @@
 
             // Draw gradient on top of both stripes
             const grad=ctx.createLinearGradient(85,0, 120,0);
-            grad.addColorStop(0, "RGBA(0,0,0,0.0)");
+            grad.addColorStop(0, "RGBA(0,0,0,0.5)");
+            grad.addColorStop(0.4, "RGBA(0,0,0,0.0)"); 
+            grad.addColorStop(0.6, "RGBA(0,0,0,0.0)"); 
             grad.addColorStop(1, "RGBA(0,0,0,1.0)"); 
             ctx.fillStyle=grad;
             ctx.fillRect(80,5,40,160);
