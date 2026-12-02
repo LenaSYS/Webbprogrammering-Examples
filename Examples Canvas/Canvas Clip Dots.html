@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+ <head>
+     <script>
+        var ctx;
+
+        function startcanvas()
+        {
+            var c = document.getElementById("canvasid");
+            ctx = c.getContext("2d");
+
+            redraw();
+        }
+
+        function redraw()
+        {
+            ctx.clearRect(0,0,200,200);
+
+            ctx.fillStyle = 'blue';
+            ctx.fillRect(50,50,120,120);
+
+            // Save and restore for clipping area
+            ctx.save();
+
+            ctx.beginPath();
+            ctx.moveTo(30,30);
+            ctx.lineTo(200,50);
+            ctx.lineTo(100,200);
+            ctx.lineTo(30,30);
+            ctx.clip();
+
+            ctx.fillStyle = 'yellow';
+
+            // Draw many circles
+            for(var xk=0;xk<200;xk+=10){
+                for(var yk=0;yk<200;yk+=10){ 
+                    ctx.beginPath();
+                    ctx.arc(xk, yk, (yk/200)*5.0, 0, Math.PI * 2);
+                    ctx.fill();                
+                }           
+            }
+
+            ctx.restore();
+
+            window.requestAnimationFrame(redraw);
+        }
+     </script>
+ </head>
+ <body onload="startcanvas();">
+     <canvas id="canvasid" width="200" height="200" style="border:1px solid red;width:400px;height:400px;image-rendering: pixelated;">
+        
+     </canvas>
+ </body>
+</html>
