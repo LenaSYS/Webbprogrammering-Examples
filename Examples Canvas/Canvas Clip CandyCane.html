@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+ <head>
+     <script>
+        var ctx;
+
+        function startcanvas()
+        {
+            var c = document.getElementById("canvasid");
+            ctx = c.getContext("2d");
+
+            redraw();
+        }
+
+        function redraw()
+        {
+            var clipstate=document.getElementById("myCheck").checked;
+
+            ctx.clearRect(0,0,200,200);
+
+            ctx.fillStyle = 'blue';
+            ctx.fillRect(50,50,120,120);
+
+            // Save and restore for clipping area
+            ctx.save();
+
+            ctx.beginPath();
+
+            // Candy cane shape
+            ctx.arc(100, 20, 15, Math.PI, 0);
+            ctx.lineTo(115,150);
+            ctx.arc(100, 150, 15, 0, Math.PI);
+            ctx.lineTo(85,20);
+            
+            if(clipstate) ctx.clip();
+            //ctx.stroke();
+
+            ctx.fillStyle = 'red';
+            //ctx.fillRect(0,0,200,200);
+
+            for(var xk=0;xk<400;xk+=20){
+                    // Even odd fill color
+                    if((xk%40)==0){
+                        ctx.fillStyle = 'red';                    
+                    }else{
+                        ctx.fillStyle = 'white';                                        
+                    }
+
+                    // Draw stripe
+                    ctx.beginPath();
+                    ctx.moveTo(xk,0);
+                    ctx.lineTo(xk+20,0);
+                    ctx.lineTo(0,xk+20);
+                    ctx.lineTo(0,xk);
+                    ctx.fill();
+            }
+
+            // Draw gradient on top of both stripes
+            const grad=ctx.createLinearGradient(85,0, 120,0);
+            grad.addColorStop(0, "RGBA(0,0,0,0.0)");
+            grad.addColorStop(1, "RGBA(0,0,0,1.0)"); 
+            ctx.fillStyle=grad;
+            ctx.fillRect(80,5,40,160);
+
+            ctx.restore();
+
+            window.requestAnimationFrame(redraw);
+        }
+     </script>
+ </head>
+ <body onload="startcanvas();">
+     <canvas id="canvasid" width="200" height="200" style="border:1px solid red;width:400px;height:400px;image-rendering: pixelated;">
+        
+     </canvas>
+     Clip On / Off <input id="myCheck" type="checkbox">
+ </body>
+</html>
