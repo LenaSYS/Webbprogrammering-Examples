@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html>
+ <head>
+     <script>
+        var ctx;
+
+function Melon(){
+
+       //--==## radial-gradient-1 radialGradient ##==--
+    var GNO001=ctx.createRadialGradient(40.54,42.25,0,40.54,42.25,28.8);
+    GNO001.addColorStop(0.1185,'RGB(245,136,99)');
+    GNO001.addColorStop(0.8676,'RGB(235,79,105)');
+       //--==## radial-gradient-2 radialGradient ##==--
+    var GNO002=ctx.createRadialGradient(52,51,0,52,51,33);
+    GNO002.addColorStop(0,'RGBA(89,132,59,0)');
+    GNO002.addColorStop(0.2837,'RGBA(87,131,59,0.199)');
+    GNO002.addColorStop(0.4827,'RGBA(83,125,56,0.338)');
+    GNO002.addColorStop(0.6559,'RGBA(75,116,53,0.459)');
+    GNO002.addColorStop(0.8142,'RGBA(64,104,47,0.57)');
+    GNO002.addColorStop(0.9611,'RGBA(50,88,39,0.673)');
+    GNO002.addColorStop(1,'RGBA(46,83,36,0.7)');
+
+   // --------======####Darker START ####======--------
+      ctx.fillStyle='#59853c';
+      ctx.beginPath();
+      ctx.moveTo(75,17);
+      ctx.bezierCurveTo(74,15,73,14,73,14);
+      ctx.bezierCurveTo(79,22,71,41,54,57);
+      ctx.bezierCurveTo(37,74,17,81,9,73);
+      ctx.bezierCurveTo(10,76,13,78,16,81);
+      ctx.bezierCurveTo(25,87,40,90,53,88);
+      ctx.bezierCurveTo(63,87,72,83,79,76);
+      ctx.bezierCurveTo(86,67,88,56,86,45);
+      ctx.bezierCurveTo(85,34,80,24,75,17);
+      ctx.lineTo(75,17);
+      ctx.fill();
+      // --------======#### END ####======--------
+   // --------======####Lighter START ####======--------
+      ctx.fillStyle='#9ca839';
+      ctx.beginPath();
+      ctx.moveTo(57,54);
+      ctx.bezierCurveTo(63,56,75,73,78,77);
+      ctx.bezierCurveTo(78,76,78,76,79,76);
+      ctx.bezierCurveTo(79,75,80,74,81,73);
+      ctx.bezierCurveTo(79,67,65,53,61,49);
+      ctx.bezierCurveTo(60,51,59,53,57,54);
+      ctx.lineTo(57,54);
+      ctx.fill();
+
+      ctx.fillStyle='#9ca839';
+      ctx.beginPath();
+      ctx.moveTo(66,44);
+      ctx.lineTo(83,69);
+      ctx.bezierCurveTo(84,67,84,66,85,64);
+      ctx.bezierCurveTo(83,61,72,43,69,38);
+      ctx.bezierCurveTo(68,40,67,42,66,44);
+      ctx.lineTo(66,44);
+      ctx.fill();
+      
+      ctx.fillStyle='#9ca839';
+      ctx.beginPath();
+      ctx.moveTo(85,45);
+      ctx.bezierCurveTo(84,43,76,31,74,27);
+      ctx.bezierCurveTo(73,30,72,32,71,34);
+      ctx.bezierCurveTo(79,38,84,55,86,60);
+      ctx.lineTo(86,60);
+      ctx.bezierCurveTo(86,59,86,58,87,57);
+      ctx.bezierCurveTo(86,53,85,47,85,45);
+      ctx.lineTo(85,45);
+      ctx.fill();
+      
+      ctx.fillStyle='#9ca839';
+      ctx.beginPath();
+      ctx.moveTo(15,76);
+      ctx.bezierCurveTo(20,83,44,88,49,89);
+      ctx.bezierCurveTo(50,89,50,89,50,89);
+      ctx.bezierCurveTo(47,87,29,78,24,75);
+      ctx.bezierCurveTo(20,76,17,77,15,76);
+      ctx.lineTo(15,76);
+      ctx.fill();
+      
+      ctx.fillStyle='#9ca839';
+      ctx.beginPath();
+      ctx.moveTo(31,73);
+      ctx.bezierCurveTo(35,75,55,87,61,87);
+      ctx.bezierCurveTo(63,86,65,85,67,84);
+      ctx.bezierCurveTo(65,84,46,78,38,70);
+      ctx.bezierCurveTo(35,71,33,72,31,73);
+      ctx.lineTo(31,73);
+      ctx.fill();
+      
+      ctx.fillStyle='#9ca839';
+      ctx.beginPath();
+      ctx.moveTo(42,67);
+      ctx.bezierCurveTo(47,73,66,81,70,82);
+      ctx.bezierCurveTo(72,81,74,80,75,79);
+      ctx.bezierCurveTo(66,75,53,65,49,62);
+      ctx.bezierCurveTo(47,63,45,65,42,67);
+      ctx.lineTo(42,67);
+      ctx.fill();
+      // --------======#### END ####======--------
+      //--==## Outer path ##==--
+   ctx.fillStyle='#99af3b';
+   ctx.beginPath();
+   ctx.moveTo(72,13);
+   ctx.bezierCurveTo(80,21,72,41,54,58);
+   ctx.bezierCurveTo(43,68,32,74,23,76);
+   ctx.bezierCurveTo(17,77,11,77,8,73);
+   ctx.bezierCurveTo(1,65,9,45,26,29);
+   ctx.bezierCurveTo(44,12,64,5,72,13);
+   ctx.bezierCurveTo(80,21,64,5,72,13);
+   ctx.lineTo(72,13);
+   ctx.fill();
+      //--==## Rind path ##==--
+   ctx.fillStyle='#f3c8ab';
+   ctx.beginPath();
+   ctx.moveTo(71,14);
+   ctx.bezierCurveTo(77,20,73,34,62,47);
+   ctx.bezierCurveTo(59,51,57,54,53,57);
+   ctx.bezierCurveTo(36,73,17,80,9,72);
+   ctx.bezierCurveTo(2,65,10,45,27,29);
+   ctx.bezierCurveTo(44,13,64,6,71,14);
+   ctx.lineTo(71,14);
+   ctx.fill();
+
+      //--==## Meat path ##==--
+   ctx.fillStyle=GNO001;
+   ctx.beginPath();
+   ctx.moveTo(70,15);
+   ctx.bezierCurveTo(77,22,69,40,52,56);
+   ctx.bezierCurveTo(46,61,40,66,34,69);
+   ctx.bezierCurveTo(24,74,15,76,10,71);
+   ctx.bezierCurveTo(4,64,12,46,28,30);
+   ctx.bezierCurveTo(45,14,63,8,70,15);
+   ctx.lineTo(70,15);
+   ctx.fill();
+   // --------======####Pips START ####======--------
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(22,42);
+      ctx.bezierCurveTo(21,42,20,43,20,43);
+      ctx.bezierCurveTo(19,44,19,44,19,45);
+      ctx.bezierCurveTo(19,46,19,46,20,47);
+      ctx.bezierCurveTo(20,47,21,48,22,48);
+      ctx.bezierCurveTo(23,48,24,47,25,47);
+      ctx.bezierCurveTo(26,46,26,46,26,45);
+      ctx.bezierCurveTo(26,44,26,44,25,43);
+      ctx.bezierCurveTo(24,43,23,42,22,42);
+      ctx.lineTo(22,42);
+      ctx.fill();
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(36,37);
+      ctx.bezierCurveTo(37,36,37,35,37,34);
+      ctx.bezierCurveTo(36,34,36,33,35,32);
+      ctx.bezierCurveTo(34,31,33,31,32,31);
+      ctx.bezierCurveTo(32,31,31,31,30,32);
+      ctx.bezierCurveTo(30,32,30,33,30,34);
+      ctx.bezierCurveTo(31,35,31,36,32,36);
+      ctx.bezierCurveTo(33,37,34,37,35,37);
+      ctx.bezierCurveTo(35,37,36,37,36,37);
+      ctx.lineTo(36,37);
+      ctx.fill();
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(48,28);
+      ctx.bezierCurveTo(49,28,49,27,49,26);
+      ctx.bezierCurveTo(49,25,49,24,49,23);
+      ctx.bezierCurveTo(48,22,48,22,47,21);
+      ctx.bezierCurveTo(47,21,46,20,45,21);
+      ctx.bezierCurveTo(45,21,44,21,44,22);
+      ctx.bezierCurveTo(44,23,44,24,44,25);
+      ctx.bezierCurveTo(45,26,45,27,46,27);
+      ctx.bezierCurveTo(47,28,47,28,48,28);
+      ctx.lineTo(48,28);
+      ctx.fill();
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(63,18);
+      ctx.bezierCurveTo(63,18,62,18,61,18);
+      ctx.bezierCurveTo(60,18,60,19,59,19);
+      ctx.bezierCurveTo(58,20,58,21,58,22);
+      ctx.bezierCurveTo(58,23,58,24,59,24);
+      ctx.bezierCurveTo(59,25,60,25,61,24);
+      ctx.bezierCurveTo(62,24,63,24,63,23);
+      ctx.bezierCurveTo(64,22,64,21,64,20);
+      ctx.bezierCurveTo(64,19,64,19,63,18);
+      ctx.lineTo(63,18);
+      ctx.fill();
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(58,33);
+      ctx.bezierCurveTo(57,33,56,34,56,34);
+      ctx.bezierCurveTo(55,35,54,36,54,36);
+      ctx.bezierCurveTo(54,37,55,38,56,38);
+      ctx.bezierCurveTo(56,39,57,39,58,39);
+      ctx.bezierCurveTo(60,39,60,39,61,38);
+      ctx.bezierCurveTo(62,38,62,37,62,36);
+      ctx.bezierCurveTo(62,35,62,35,61,34);
+      ctx.bezierCurveTo(60,34,59,33,58,33);
+      ctx.lineTo(58,33);
+      ctx.fill();
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(47,47);
+      ctx.bezierCurveTo(47,47,46,48,46,49);
+      ctx.bezierCurveTo(46,49,47,50,47,51);
+      ctx.bezierCurveTo(48,52,49,53,50,53);
+      ctx.bezierCurveTo(50,53,51,53,52,53);
+      ctx.bezierCurveTo(52,52,53,52,53,51);
+      ctx.bezierCurveTo(53,50,52,49,52,48);
+      ctx.bezierCurveTo(51,47,50,47,49,46);
+      ctx.bezierCurveTo(49,46,48,46,47,47);
+      ctx.lineTo(47,47);
+      ctx.fill();
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(34,55);
+      ctx.bezierCurveTo(34,55,33,55,33,56);
+      ctx.bezierCurveTo(33,57,32,58,33,59);
+      ctx.bezierCurveTo(33,60,34,61,34,62);
+      ctx.bezierCurveTo(35,62,36,63,36,62);
+      ctx.bezierCurveTo(37,62,37,62,38,61);
+      ctx.bezierCurveTo(38,60,38,59,38,58);
+      ctx.bezierCurveTo(38,57,37,56,36,55);
+      ctx.bezierCurveTo(36,55,35,54,34,55);
+      ctx.lineTo(34,55);
+      ctx.fill();
+      ctx.fillStyle='#584141';
+      ctx.beginPath();
+      ctx.moveTo(18,59);
+      ctx.bezierCurveTo(17,60,16,61,16,62);
+      ctx.bezierCurveTo(16,63,16,64,17,64);
+      ctx.bezierCurveTo(18,65,18,65,19,64);
+      ctx.bezierCurveTo(20,64,21,63,22,63);
+      ctx.bezierCurveTo(22,62,23,61,23,60);
+      ctx.bezierCurveTo(23,59,23,59,22,58);
+      ctx.bezierCurveTo(22,58,21,57,20,58);
+      ctx.bezierCurveTo(19,58,18,59,18,59);
+      ctx.lineTo(18,59);
+      ctx.fill();
+      // --------======#### END ####======--------
+      //--==## Shadow path ##==--
+   ctx.fillStyle=GNO002;
+   ctx.beginPath();
+   ctx.moveTo(75,18);
+   ctx.bezierCurveTo(74,17,73,16,73,15);
+   ctx.bezierCurveTo(79,23,71,43,54,59);
+   ctx.bezierCurveTo(37,75,17,82,9,74);
+   ctx.bezierCurveTo(10,77,13,79,16,82);
+   ctx.bezierCurveTo(25,89,40,91,53,89);
+   ctx.bezierCurveTo(63,88,72,84,79,77);
+   ctx.bezierCurveTo(86,68,88,57,86,46);
+   ctx.bezierCurveTo(85,35,80,25,75,18);
+   ctx.lineTo(75,18);
+   ctx.fill();
+}
+
+function Diamond(){
+
+    //--==## linear-gradient-1 linearGradient ##==--
+    GNO003=ctx.createLinearGradient(43,10,51,30);
+    GNO003.addColorStop(0,'RGB(193,232,247)');
+    GNO003.addColorStop(0.3367,'RGB(129,202,241)');
+    GNO003.addColorStop(0.7728,'RGB(193,232,247)');
+
+    ctx.fillStyle='#689ad2';
+    ctx.beginPath();
+    ctx.moveTo(8,38);
+    ctx.lineTo(34,50);
+    ctx.lineTo(57,51);
+    ctx.lineTo(84,42);
+    ctx.lineTo(76,17);
+    ctx.lineTo(69,25);
+    ctx.lineTo(47,28);
+    ctx.lineTo(24,25);
+    ctx.lineTo(16,17);
+    ctx.lineTo(8,38);
+    ctx.fill();
+    ctx.fillStyle=GNO003;
+    ctx.beginPath();
+    ctx.moveTo(32,11);
+    ctx.lineTo(16,17);
+    ctx.lineTo(24,25);
+    ctx.lineTo(47,28);
+    ctx.lineTo(69,25);
+    ctx.lineTo(76,17);
+    ctx.lineTo(60,11);
+    ctx.lineTo(32,11);
+    ctx.fill();
+    ctx.fillStyle='#81caf1';
+    ctx.beginPath();
+    ctx.moveTo(8,38);
+    ctx.lineTo(47,92);
+    ctx.lineTo(21,47);
+    ctx.lineTo(8,38);
+    ctx.fill();
+    ctx.fillStyle='#689ad2';
+    ctx.beginPath();
+    ctx.moveTo(34,50);
+    ctx.lineTo(21,47);
+    ctx.lineTo(47,92);
+    ctx.lineTo(34,50);
+    ctx.fill();
+    ctx.fillStyle='#81caf1';
+    ctx.beginPath();
+    ctx.moveTo(84,42);
+    ctx.lineTo(70,47);
+    ctx.lineTo(47,92);
+    ctx.lineTo(84,42);
+    ctx.fill();
+    ctx.fillStyle='#c1e8f7';
+    ctx.beginPath();
+    ctx.moveTo(57,51);
+    ctx.lineTo(70,47);
+    ctx.lineTo(47,92);
+    ctx.lineTo(57,51);
+    ctx.fill();
+    ctx.fillStyle='#81caf1';
+    ctx.beginPath();
+    ctx.moveTo(34,50);
+    ctx.lineTo(57,51);
+    ctx.lineTo(47,92);
+    ctx.lineTo(34,50);
+    ctx.fill();
+    ctx.fillStyle='#81caf1';
+    ctx.beginPath();
+    ctx.moveTo(21,47);
+    ctx.lineTo(34,50);
+    ctx.lineTo(24,25);
+    ctx.lineTo(21,47);
+    ctx.fill();
+    ctx.fillStyle='#81caf1';
+    ctx.beginPath();
+    ctx.moveTo(70,47);
+    ctx.lineTo(57,51);
+    ctx.lineTo(69,25);
+    ctx.lineTo(70,47);
+    ctx.fill();
+    ctx.fillStyle='#81caf1';
+    ctx.beginPath();
+    ctx.moveTo(2,31);
+    ctx.lineTo(8,38);
+    ctx.lineTo(16,17);
+    ctx.lineTo(2,31);
+    ctx.fill();
+    ctx.fillStyle='#c1e8f7';
+    ctx.beginPath();
+    ctx.moveTo(34,50);
+    ctx.lineTo(57,51);
+    ctx.lineTo(47,28);
+    ctx.lineTo(34,50);
+    ctx.fill();
+    ctx.fillStyle='#c1e8f7';
+    ctx.beginPath();
+    ctx.moveTo(21,47);
+    ctx.lineTo(24,25);
+    ctx.lineTo(8,38);
+    ctx.lineTo(21,47);
+    ctx.fill();
+    ctx.fillStyle='#c1e8f7';
+    ctx.beginPath();
+    ctx.moveTo(70,47);
+    ctx.lineTo(84,42);
+    ctx.lineTo(69,25);
+    ctx.lineTo(70,47);
+    ctx.fill();
+    ctx.fillStyle='#81caf1';
+    ctx.beginPath();
+    ctx.moveTo(76,17);
+    ctx.lineTo(84,42);
+    ctx.lineTo(91,32);
+    ctx.lineTo(76,17);
+    ctx.fill();
+}
+
+function Bar(){
+
+    var GNO004=ctx.createLinearGradient(44,31,49,72);
+    GNO004.addColorStop(0.2149,'RGB(56,56,57)');
+    GNO004.addColorStop(0.4732,'RGB(95,96,98)');
+    GNO004.addColorStop(0.6004,'RGB(0,0,0)');
+       //--==## linear-gradient-3 linearGradient ##==--
+    var GNO005=ctx.createLinearGradient(24,68,22,47);
+    GNO005.addColorStop(0.2223,'RGB(255,255,255)');
+    GNO005.addColorStop(0.8343,'RGB(134,136,138)');
+       //--==## linear-gradient-4 linearGradient ##==--
+    var GNO006=ctx.createLinearGradient(45,66,43,45);
+    GNO006.addColorStop(0.2223,'RGB(255,255,255)');
+    GNO006.addColorStop(0.8343,'RGB(134,136,138)');
+       //--==## linear-gradient-5 linearGradient ##==--
+    var GNO007=ctx.createLinearGradient(69,63,67,42);
+    GNO007.addColorStop(0.2223,'RGB(255,255,255)');
+    GNO007.addColorStop(0.8343,'RGB(134,136,138)');
+
+   ctx.fillStyle=GNO004;
+   ctx.beginPath();
+   ctx.moveTo(3,30);
+   ctx.lineTo(90,30);
+   ctx.lineTo(90,75);
+   ctx.lineTo(3,75);
+   ctx.lineTo(3,30);
+   ctx.fill();
+   // --------======#### START ####======--------
+      ctx.fillStyle=GNO005;
+      ctx.beginPath();
+      ctx.moveTo(26,52);
+      ctx.bezierCurveTo(28,53,30,53,30,53);
+      ctx.bezierCurveTo(31,54,32,55,32,55);
+      ctx.bezierCurveTo(32,56,32,58,31,59);
+      ctx.bezierCurveTo(30,60,28,61,27,61);
+      ctx.bezierCurveTo(26,61,25,61,23,61);
+      ctx.lineTo(12,61);
+      ctx.lineTo(13,58);
+      ctx.lineTo(15,58);
+      ctx.lineTo(19,47);
+      ctx.lineTo(16,47);
+      ctx.lineTo(17,43);
+      ctx.lineTo(27,43);
+      ctx.bezierCurveTo(29,43,30,44,31,44);
+      ctx.bezierCurveTo(32,44,33,46,33,48);
+      ctx.bezierCurveTo(33,49,33,50,32,51);
+      ctx.bezierCurveTo(30,51,29,52,26,52);
+      ctx.lineTo(26,52);
+      ctx.moveTo(20,58);
+      ctx.bezierCurveTo(22,58,23,58,24,58);
+      ctx.bezierCurveTo(26,57,27,57,27,55);
+      ctx.bezierCurveTo(27,55,26,54,26,54);
+      ctx.bezierCurveTo(25,53,23,53,22,53);
+      ctx.lineTo(21,53);
+      ctx.lineTo(20,58);
+      ctx.moveTo(22,50);
+      ctx.lineTo(23,50);
+      ctx.bezierCurveTo(25,50,26,50,27,50);
+      ctx.bezierCurveTo(28,49,29,48,29,47);
+      ctx.bezierCurveTo(29,47,28,46,28,46);
+      ctx.bezierCurveTo(27,46,26,46,25,46);
+      ctx.lineTo(24,46);
+      ctx.lineTo(22,50);
+      ctx.fill();
+      ctx.fillStyle=GNO006;
+      ctx.beginPath();
+      ctx.moveTo(40,56);
+      ctx.lineTo(39,58);
+      ctx.lineTo(40,58);
+      ctx.lineTo(40,61);
+      ctx.lineTo(33,61);
+      ctx.lineTo(33,58);
+      ctx.lineTo(34,58);
+      ctx.lineTo(47,44);
+      ctx.lineTo(50,44);
+      ctx.lineTo(55,58);
+      ctx.lineTo(56,58);
+      ctx.lineTo(56,61);
+      ctx.lineTo(47,61);
+      ctx.lineTo(47,58);
+      ctx.lineTo(50,58);
+      ctx.lineTo(50,56);
+      ctx.lineTo(40,56);
+      ctx.lineTo(40,56);
+      ctx.moveTo(43,53);
+      ctx.lineTo(49,53);
+      ctx.lineTo(48,48);
+      ctx.lineTo(43,53);
+      ctx.fill();
+      ctx.fillStyle=GNO007;
+      ctx.beginPath();
+      ctx.moveTo(66,54);
+      ctx.lineTo(65,58);
+      ctx.lineTo(67,58);
+      ctx.lineTo(67,61);
+      ctx.lineTo(57,61);
+      ctx.lineTo(58,58);
+      ctx.lineTo(60,58);
+      ctx.lineTo(64,47);
+      ctx.lineTo(61,47);
+      ctx.lineTo(61,43);
+      ctx.lineTo(72,43);
+      ctx.bezierCurveTo(74,43,76,44,77,44);
+      ctx.bezierCurveTo(78,45,79,45,79,48);
+      ctx.bezierCurveTo(79,49,78,50,77,51);
+      ctx.bezierCurveTo(76,52,75,53,73,53);
+      ctx.lineTo(78,58);
+      ctx.lineTo(79,58);
+      ctx.lineTo(79,61);
+      ctx.lineTo(73,61);
+      ctx.lineTo(69,54);
+      ctx.lineTo(66,54);
+      ctx.moveTo(67,51);
+      ctx.lineTo(68,51);
+      ctx.bezierCurveTo(69,51,71,51,72,50);
+      ctx.bezierCurveTo(73,49,74,48,74,47);
+      ctx.bezierCurveTo(74,47,74,46,73,46);
+      ctx.bezierCurveTo(72,46,71,46,70,46);
+      ctx.lineTo(69,46);
+      ctx.lineTo(67,51);
+      ctx.fill();
+      // --------======#### END ####======--------
+}
+
+function Seven(){
+
+    var GNO008=ctx.createLinearGradient(67,79,29,7);
+    GNO008.addColorStop(0.2223,'RGB(188,50,91)');
+    GNO008.addColorStop(0.8343,'RGB(116,20,52)');
+       //--==## linear-gradient-7 linearGradient ##==--
+    var GNO009=ctx.createLinearGradient(48,15,48,86);
+    GNO009.addColorStop(0,'RGB(251,205,204)');
+    GNO009.addColorStop(0.2223,'RGB(242,106,118)');
+    GNO009.addColorStop(0.8343,'RGB(232,76,108)');
+    GNO009.addColorStop(1,'RGB(116,16,52)');
+
+   ctx.fillStyle=GNO008;
+   ctx.beginPath();
+   ctx.moveTo(47,89);
+   ctx.lineTo(20,89);
+   ctx.lineTo(21,84);
+   ctx.bezierCurveTo(21,83,21,81,22,79);
+   ctx.bezierCurveTo(22,72,23,61,32,52);
+   ctx.bezierCurveTo(40,44,49,35,53,31);
+   ctx.bezierCurveTo(52,30,50,29,47,29);
+   ctx.bezierCurveTo(46,29,45,29,45,29);
+   ctx.bezierCurveTo(36,29,33,32,32,33);
+   ctx.bezierCurveTo(31,34,31,35,31,36);
+   ctx.lineTo(32,40);
+   ctx.lineTo(27,40);
+   ctx.lineTo(10,40);
+   ctx.lineTo(15,13);
+   ctx.lineTo(31,13);
+   ctx.lineTo(32,14);
+   ctx.bezierCurveTo(36,13,42,10,47,10);
+   ctx.bezierCurveTo(50,10,53,11,55,12);
+   ctx.bezierCurveTo(60,15,63,15,64,15);
+   ctx.bezierCurveTo(66,15,67,15,67,14);
+   ctx.lineTo(68,12);
+   ctx.lineTo(70,13);
+   ctx.lineTo(85,13);
+   ctx.lineTo(85,34);
+   ctx.lineTo(79,34);
+   ctx.lineTo(74,38);
+   ctx.bezierCurveTo(52,54,50,70,48,82);
+   ctx.bezierCurveTo(48,83,48,84,48,85);
+   ctx.lineTo(47,89);
+   ctx.fill();
+   ctx.fillStyle='#fbd0cf';
+   ctx.beginPath();
+   ctx.moveTo(82,15);
+   ctx.lineTo(69,15);
+   ctx.bezierCurveTo(69,15,65,21,53,14);
+   ctx.bezierCurveTo(44,9,30,18,30,18);
+   ctx.lineTo(28,15);
+   ctx.lineTo(16,15);
+   ctx.lineTo(14,36);
+   ctx.lineTo(27,36);
+   ctx.bezierCurveTo(27,36,25,23,46,24);
+   ctx.bezierCurveTo(57,24,57,29,57,29);
+   ctx.bezierCurveTo(57,29,45,42,34,53);
+   ctx.bezierCurveTo(23,64,26,77,24,83);
+   ctx.lineTo(44,85);
+   ctx.bezierCurveTo(46,73,43,55,68,37);
+   ctx.lineTo(76,30);
+   ctx.lineTo(81,30);
+   ctx.lineTo(82,15);
+   ctx.fill();
+   ctx.fillStyle=GNO009;
+   ctx.beginPath();
+   ctx.moveTo(82,17);
+   ctx.lineTo(71,17);
+   ctx.bezierCurveTo(71,17,67,23,54,16);
+   ctx.bezierCurveTo(46,11,31,20,31,20);
+   ctx.lineTo(30,17);
+   ctx.lineTo(18,17);
+   ctx.lineTo(15,36);
+   ctx.lineTo(28,37);
+   ctx.bezierCurveTo(28,37,26,25,47,26);
+   ctx.bezierCurveTo(58,26,58,32,58,32);
+   ctx.bezierCurveTo(58,32,46,44,35,55);
+   ctx.bezierCurveTo(24,66,27,80,25,85);
+   ctx.lineTo(45,85);
+   ctx.bezierCurveTo(46,73,47,54,72,35);
+   ctx.lineTo(78,31);
+   ctx.lineTo(82,31);
+   ctx.lineTo(82,17);
+   ctx.fill();
+}
+
+function Bell(){
+
+    var GNO010=ctx.createRadialGradient(48,13,0,48,13,7);
+    GNO010.addColorStop(0.1216,'RGB(145,110,53)');
+    GNO010.addColorStop(0.1635,'RGB(189,157,102)');
+    GNO010.addColorStop(0.2035,'RGB(232,204,151)');
+    GNO010.addColorStop(0.2235,'RGB(255,228,175)');
+    GNO010.addColorStop(0.2804,'RGB(251,213,145)');
+    GNO010.addColorStop(0.3534,'RGB(247,196,113)');
+    GNO010.addColorStop(0.3915,'RGB(245,190,101)');
+    GNO010.addColorStop(0.568,'RGB(227,168,70)');
+    GNO010.addColorStop(0.7142,'RGB(216,156,54)');
+    GNO010.addColorStop(0.8082,'RGB(212,152,48)');
+    GNO010.addColorStop(0.8159,'RGB(207,148,48)');
+    GNO010.addColorStop(0.8748,'RGB(182,130,45)');
+    GNO010.addColorStop(0.9354,'RGB(168,120,43)');
+    GNO010.addColorStop(1,'RGB(164,117,42)');
+       //--==## linear-gradient-8 linearGradient ##==--
+    var GNO011=ctx.createLinearGradient(23,51,66,50);
+    GNO011.addColorStop(0.0483,'RGB(202,152,77)');
+    GNO011.addColorStop(0.1031,'RGB(207,153,67)');
+    GNO011.addColorStop(0.1987,'RGB(216,156,53)');
+    GNO011.addColorStop(0.2205,'RGB(223,170,78)');
+    GNO011.addColorStop(0.259,'RGB(235,193,119)');
+    GNO011.addColorStop(0.2928,'RGB(245,211,148)');
+    GNO011.addColorStop(0.3203,'RGB(252,223,167)');
+    GNO011.addColorStop(0.338,'RGB(255,228,175)');
+    GNO011.addColorStop(0.4122,'RGB(251,213,145)');
+    GNO011.addColorStop(0.5077,'RGB(247,196,113)');
+    GNO011.addColorStop(0.5575,'RGB(245,190,101)');
+    GNO011.addColorStop(0.5908,'RGB(240,184,92)');
+    GNO011.addColorStop(0.7338,'RGB(219,160,59)');
+    GNO011.addColorStop(0.8082,'RGB(212,152,48)');
+    GNO011.addColorStop(0.8159,'RGB(207,148,48)');
+    GNO011.addColorStop(0.8748,'RGB(182,130,45)');
+    GNO011.addColorStop(0.9354,'RGB(168,120,43)');
+    GNO011.addColorStop(1,'RGB(164,117,42)');
+       //--==## linear-gradient-9 linearGradient ##==--
+    
+    var GNO012=ctx.createLinearGradient(7,68,90,68);
+    GNO012.addColorStop(0.1216,'RGB(202,152,77)');
+    GNO012.addColorStop(0.1635,'RGB(224,184,120)');
+    GNO012.addColorStop(0.2035,'RGB(245,215,158)');
+    GNO012.addColorStop(0.2235,'RGB(255,228,175)');
+    GNO012.addColorStop(0.2804,'RGB(251,213,145)');
+    GNO012.addColorStop(0.3534,'RGB(247,196,113)');
+    GNO012.addColorStop(0.3915,'RGB(245,190,101)');
+    GNO012.addColorStop(0.568,'RGB(227,168,70)');
+    GNO012.addColorStop(0.7142,'RGB(216,156,54)');
+    GNO012.addColorStop(0.8082,'RGB(212,152,48)');
+    GNO012.addColorStop(0.8159,'RGB(207,148,48)');
+    GNO012.addColorStop(0.8748,'RGB(182,130,45)');
+    GNO012.addColorStop(0.9354,'RGB(168,120,43)');
+    GNO012.addColorStop(1,'RGB(164,117,42)');
+
+       //--==## linear-gradient-10 linearGradient ##==--
+    var GNO013=ctx.createLinearGradient(48,82,49,19);
+    GNO013.addColorStop(0.0013,'RGBA(105,77,24,0.4)');
+    GNO013.addColorStop(0.0544,'RGBA(118,86,29,0.2)');
+    GNO013.addColorStop(0.1568,'RGBA(144,104,38,0.303)');
+    GNO013.addColorStop(0.2527,'RGBA(166,119,43,0.4)');
+    GNO013.addColorStop(0.38,'RGBA(116,84,22,0.336)');
+    GNO013.addColorStop(0.4521,'RGBA(91,64,5,0.3)');
+    GNO013.addColorStop(0.5721,'RGBA(107,77,16,0.19)');
+    GNO013.addColorStop(0.7253,'RGBA(125,90,26,0.05)');
+    GNO013.addColorStop(0.8287,'RGBA(124,89,25,0.106)');
+    GNO013.addColorStop(0.8971,'RGBA(119,85,23,0.144)');
+    GNO013.addColorStop(0.9552,'RGBA(110,79,18,0.176)');
+    GNO013.addColorStop(1,'RGBA(100,71,12,0.2)');
+
+       //--==## radial-gradient-4 radialGradient ##==--
+    var GNO014=ctx.createRadialGradient(44,82,0,44,82,7);
+    GNO014.addColorStop(0.2235,'RGB(255,228,175)');
+    GNO014.addColorStop(0.2804,'RGB(251,213,145)');
+    GNO014.addColorStop(0.3534,'RGB(247,196,113)');
+    GNO014.addColorStop(0.3915,'RGB(245,190,101)');
+    GNO014.addColorStop(0.5021,'RGB(227,168,70)');
+    GNO014.addColorStop(0.5937,'RGB(216,156,54)');
+    GNO014.addColorStop(0.6527,'RGB(212,152,48)');
+    GNO014.addColorStop(0.6598,'RGB(207,148,48)');
+    GNO014.addColorStop(0.7144,'RGB(182,130,45)');
+    GNO014.addColorStop(0.7707,'RGB(168,120,43)');
+    GNO014.addColorStop(0.8307,'RGB(164,117,42)');
+    GNO014.addColorStop(1,'RGB(116,83,23)');
+
+   ctx.fillStyle=GNO010;
+   ctx.beginPath();
+   ctx.moveTo(45,18);
+   ctx.bezierCurveTo(45,17,45,17,45,16);
+   ctx.bezierCurveTo(45,15,45,14,46,13);
+   ctx.bezierCurveTo(46,12,47,12,48,12);
+   ctx.bezierCurveTo(49,12,50,13,51,13);
+   ctx.bezierCurveTo(52,14,52,15,52,16);
+   ctx.bezierCurveTo(52,17,52,17,52,18);
+   ctx.lineTo(56,18);
+   ctx.bezierCurveTo(56,17,56,17,56,16);
+   ctx.bezierCurveTo(56,14,55,12,54,11);
+   ctx.bezierCurveTo(52,9,50,8,48,8);
+   ctx.bezierCurveTo(45,8,43,9,42,11);
+   ctx.bezierCurveTo(41,13,40,14,40,16);
+   ctx.bezierCurveTo(40,16,40,17,40,18);
+   ctx.lineTo(45,18);
+   ctx.lineTo(45,18);
+   ctx.fill();
+   ctx.fillStyle=GNO011;
+   ctx.beginPath();
+   ctx.moveTo(9,78);
+   ctx.bezierCurveTo(9,78,10,82,17,83);
+   ctx.bezierCurveTo(24,84,29,85,47,85);
+   ctx.bezierCurveTo(65,85,77,84,82,82);
+   ctx.bezierCurveTo(88,80,87,81,87,78);
+   ctx.bezierCurveTo(87,75,85,59,85,59);
+   ctx.bezierCurveTo(83,52,69,43,68,32);
+   ctx.bezierCurveTo(68,29,66,24,61,20);
+   ctx.bezierCurveTo(58,18,54,16,48,16);
+   ctx.bezierCurveTo(42,16,37,18,34,21);
+   ctx.bezierCurveTo(30,24,29,29,28,32);
+   ctx.bezierCurveTo(26,37,28,41,25,43);
+   ctx.bezierCurveTo(22,45,13,53,13,60);
+   ctx.bezierCurveTo(12,66,9,70,9,78);
+   ctx.lineTo(9,78);
+   ctx.fill();
+   ctx.fillStyle=GNO012;
+   ctx.beginPath();
+   ctx.moveTo(9,63);
+   ctx.lineTo(9,78);
+   ctx.lineTo(11,77);
+   ctx.bezierCurveTo(11,77,21,72,45,72);
+   ctx.bezierCurveTo(67,72,85,72,87,80);
+   ctx.bezierCurveTo(87,81,87,63,87,63);
+   ctx.bezierCurveTo(87,63,88,60,79,58);
+   ctx.bezierCurveTo(70,57,59,55,46,55);
+   ctx.bezierCurveTo(34,55,9,58,9,63);
+   ctx.lineTo(9,63);
+   ctx.fill();
+   ctx.fillStyle='#f3bc60';
+   ctx.beginPath();
+   ctx.moveTo(48,72);
+   ctx.bezierCurveTo(27,72,9,75,9,79);
+   ctx.bezierCurveTo(9,82,27,85,48,85);
+   ctx.bezierCurveTo(69,85,87,82,87,79);
+   ctx.bezierCurveTo(87,73,69,72,48,72);
+   ctx.lineTo(48,72);
+   ctx.moveTo(48,83);
+   ctx.bezierCurveTo(28,83,12,81,12,79);
+   ctx.bezierCurveTo(12,76,28,75,48,75);
+   ctx.bezierCurveTo(68,75,84,76,84,79);
+   ctx.bezierCurveTo(84,81,68,83,48,83);
+   ctx.lineTo(48,83);
+   ctx.fill();
+   ctx.fillStyle=GNO013;
+   ctx.beginPath();
+   ctx.moveTo(9,78);
+   ctx.bezierCurveTo(9,78,10,82,17,83);
+   ctx.bezierCurveTo(24,84,30,85,48,85);
+   ctx.bezierCurveTo(66,85,77,84,83,82);
+   ctx.bezierCurveTo(88,80,87,81,87,78);
+   ctx.bezierCurveTo(87,75,86,59,86,59);
+   ctx.bezierCurveTo(83,52,69,43,68,32);
+   ctx.bezierCurveTo(68,29,66,25,63,22);
+   ctx.bezierCurveTo(60,18,55,16,48,16);
+   ctx.bezierCurveTo(41,16,37,18,34,21);
+   ctx.bezierCurveTo(30,25,29,29,28,32);
+   ctx.bezierCurveTo(26,37,28,41,25,43);
+   ctx.bezierCurveTo(22,45,14,53,13,59);
+   ctx.bezierCurveTo(12,66,9,70,9,78);
+   ctx.lineTo(9,78);
+   ctx.fill();
+   ctx.fillStyle=GNO014;
+   ctx.beginPath();
+   ctx.moveTo(55,84);
+   ctx.bezierCurveTo(55,86,54,88,52,90);
+   ctx.bezierCurveTo(51,91,49,92,47,92);
+   ctx.bezierCurveTo(45,92,43,91,42,90);
+   ctx.bezierCurveTo(40,88,39,86,39,84);
+   ctx.bezierCurveTo(39,82,40,80,42,79);
+   ctx.bezierCurveTo(43,77,45,77,47,77);
+   ctx.bezierCurveTo(49,77,51,77,52,79);
+   ctx.bezierCurveTo(54,80,55,82,55,84);
+   ctx.lineTo(55,84);
+   ctx.fill();
+}
+
+        var framecounter=0;
+
+        var wheelarray=[0,1,2,3,4];
+        var wheelarrayb=[0,1,2,3,4];
+        var wheelarrayc=[0,1,2,3,4];
+
+        var wheelstopA=5000;
+        var wheelstopB=5000;
+        var wheelstopC=5000;
+
+        var goalA=5000000;
+        var goalB=5000000;
+        var goalC=5000000;
+
+        /* Randomize array in-place using Durstenfeld shuffle algorithm */
+        function shuffleArray(array) {
+            for (var i = array.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var temp = array[i];
+                array[i] = array[j];
+                array[j] = temp;
+            }
+        }        
+
+        function startcanvas()
+        {
+            var c = document.getElementById("canvasid");
+            ctx = c.getContext("2d");
+
+            shuffleArray(wheelarray);
+            shuffleArray(wheelarrayb);
+            shuffleArray(wheelarrayc);
+
+            redraw();
+        }
+
+        function stopWheel()
+        {
+            wheelstopA=Math.floor(Math.random()*5)*100;
+            wheelstopB=Math.floor(Math.random()*5)*100;
+            wheelstopC=Math.floor(Math.random()*5)*100;
+            goalA=framecounter+60;
+            goalB=framecounter+120;
+            goalC=framecounter+180;
+        }
+
+        function drawSlot(slotno,xk,yk)
+        {
+                ctx.save();
+                ctx.translate(xk,yk+90);
+                if(slotno==0) Bell();
+                if(slotno==1) Bar();
+                if(slotno==2) Melon();
+                if(slotno==3) Seven();
+                if(slotno==4) Diamond();        
+                ctx.restore();
+        }
+
+        function mod(inp,modval)
+        {
+        return ((inp % modval) + modval) % modval;
+        }
+
+        function explain(slotno)
+        {
+            if(slotno==0) return "Bell";
+            if(slotno==1) return "Bar";
+            if(slotno==2) return "Melon";
+            if(slotno==3) return "Seven";
+            if(slotno==4) return "Diamond";
+            return "UNK";  
+        }
+
+        var yk=0;
+        var ykb=0;
+        var ykc=0;
+        var spdA=8;
+        var spdB=8;
+        var spdC=8;
+
+        function redraw()
+        {
+            var clipstate=document.getElementById("myCheck").checked;
+
+            ctx.clearRect(0,0,500,500);
+
+            // Save and restore for clipping area
+            ctx.save();
+
+            ctx.beginPath();
+
+            // Candy cane shape
+            ctx.moveTo(30,40);
+            ctx.bezierCurveTo(80, 20, 120, 20, 170, 40);
+            //ctx.moveTo(170,40);
+            ctx.bezierCurveTo(175,60,175,80,170,100);
+            //ctx.moveTo(170,100);
+            ctx.bezierCurveTo(120, 110, 80, 110, 30, 100);
+            //ctx.moveTo(30,100);
+            ctx.bezierCurveTo(25,80,25,60,30,40);
+
+            if(clipstate) ctx.clip();
+
+            // Advance pixels if frame counter has not been reached or not right position
+            if(!((framecounter>goalA)&&(yk>(wheelstopA-5))&&(yk<(wheelstopA+5)))){
+                yk+=4;            
+            } 
+            if(yk>500) yk=0;
+            
+            if(!((framecounter>goalB)&&(ykb>(wheelstopB-5))&&(ykb<(wheelstopB+5)))){
+                ykb+=4;            
+            } 
+            if(ykb>500) ykb=0;
+
+            if(!((framecounter>goalC)&&(ykc>(wheelstopC-5))&&(ykc<(wheelstopC+5)))){
+                ykc+=4;            
+            } 
+            if(ykc>500) ykc=0;
+
+            // Last wheel has stopped plus margin
+            if((framecounter>goalC+60)){
+                    console.log(explain(wheelarray[Math.floor(wheelstopA/100)])+" "+explain(wheelarrayb[Math.floor(wheelstopB/100)])+" "+explain(wheelarrayc[Math.floor(wheelstopC/100)]));
+            }
+
+            // Draw all three wheels
+            ctx.save();
+            ctx.scale(0.5,0.5);
+            for(var i=-1;i<(wheelarray.length+1);i++){
+                drawSlot(wheelarray[mod(i,5)],60,(i*-100)+yk);
+                drawSlot(wheelarrayb[mod(i,5)],160,(i*-100)+ykb);                
+                drawSlot(wheelarrayc[mod(i,5)],260,(i*-100)+ykc);                
+            }
+            ctx.restore();
+
+            // Draw wheel shading on top of wheel clip
+            const grad=ctx.createLinearGradient(0,20, 0,110);
+            grad.addColorStop(0, "RGBA(0,0,0,1.0)");
+            grad.addColorStop(0.3, "RGBA(0,0,0,0.0)"); 
+            grad.addColorStop(0.7, "RGBA(0,0,0,0.0)"); 
+            grad.addColorStop(1, "RGBA(0,0,0,0.6)"); 
+            ctx.fillStyle=grad;
+            ctx.fillRect(25,25,150,85);
+
+            ctx.restore();
+
+            framecounter++;
+
+            window.requestAnimationFrame(redraw);
+        }
+     </script>
+ </head>
+ <body onload="startcanvas();">
+     <canvas id="canvasid" width="200" height="200" style="border:1px solid red;width:400px;height:400px;image-rendering: pixelated;">
+        
+     </canvas>
+     Clip On / Off <input id="myCheck" type="checkbox">
+     <button onclick="stopWheel();">Stop Wheel</button>
+
+ </body>
+</html>
